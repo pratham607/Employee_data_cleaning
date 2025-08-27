@@ -1,0 +1,10 @@
+Employee_ID,Name,Age,Department,Salary,Joining_Date,Location
+E100,Rohan,45,Finance,74708,2015-01-01,Bengaluru
+E101,Ishita,,Sales,65040,2016-03-26,Hyderabad
+E102,,44,Finance,,Not Available,Delhi
+E103,Simran,40,Sales,30684,2018-09-12,
+E104,Priya,Twenty Five,,70834,2019-12-06,Mumbai
+E105,Aditya,29,IT,Sixty Thousand,2020/15/40,Pune
+E106,Neha,,HR,48000,,Delhi
+E101,Ishita,25,Sales,65040,2016-03-26,Hyderabad
+,Arjun,34,Finance,52000,2017-06-19, 
